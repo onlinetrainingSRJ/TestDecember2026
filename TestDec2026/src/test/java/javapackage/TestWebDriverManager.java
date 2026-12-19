@@ -17,8 +17,5 @@ public class TestWebDriverManager {
 		WebDriverManager.chromedriver().setup();
         WebDriver driver = new ChromeDriver();
 	    driver.manage().window().maximize();
-        driver.get("https://www.paytm.com");
-	
-
 }
 }
